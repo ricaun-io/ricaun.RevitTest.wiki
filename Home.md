@@ -24,6 +24,10 @@ flowchart LR
     end
 ```
 
+* **TestAdapter**: The NUnit TestAdapter is responsible for executing the `Console` and waits for the tests results.
+* **Console**: The Console application responsible for communicating with Revit, installing the `Application`, and opening/closing Revit.
+* **Application**: The Revit Plugin application is responsible for executing the tests sent by `Console`.
+
 ## RevitTest
 
 ### Application
