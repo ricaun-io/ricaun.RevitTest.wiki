@@ -1,5 +1,9 @@
 Welcome to the ricaun.RevitTest wiki!
 
+## Sample
+
+Start testing with the [RevitTest.Sample](https://github.com/ricaun-io/RevitTest) project.
+
 ## WorkFlow
 
 ```mermaid
