@@ -1,7 +1,5 @@
 Welcome to the ricaun.RevitTest wiki!
 
-Start testing with the [RevitTest.Sample](https://github.com/ricaun-io/RevitTest) project.
-
 ## WorkFlow
 
 ```mermaid
@@ -34,13 +32,13 @@ flowchart LR
 * [ricaun.NUnit](https://github.com/ricaun-io/ricaun.NUnit)
 ### Console
 * [ricaun.Revit.Installation](https://github.com/ricaun-io/ricaun.Revit.Installation)
-* [ricaun.RevitTest.Command](ricaun.RevitTest.Command)
-* [ricaun.RevitTest.Shared](ricaun.RevitTest.Shared)
-* [ricaun.RevitTest.Application.bundle.zip](ricaun.RevitTest.Application)
+* [ricaun.RevitTest.Command](../blob/develop/ricaun.RevitTest.Command)
+* [ricaun.RevitTest.Shared](../blob/develop/ricaun.RevitTest.Shared)
+* [ricaun.RevitTest.Application.bundle.zip](../blob/develop/ricaun.RevitTest.Application)
 ### Shared
 * [ricaun.NUnit](https://github.com/ricaun-io/ricaun.NUnit)
 * [ricaun.NamedPipeWrapper.Json](https://github.com/ricaun-io/named-pipe-wrapper-json)
 ### TestAdapter
-* [ricaun.RevitTest.Console.exe](ricaun.RevitTest.Console)
-* [ricaun.RevitTest.Command](ricaun.RevitTest.Command)
+* [ricaun.RevitTest.Console.exe](../blob/develop/ricaun.RevitTest.Console)
+* [ricaun.RevitTest.Command](../blob/develop/ricaun.RevitTest.Command)
 * [ricaun.Security.WinTrust](https://github.com/ricaun-io/ricaun.Security.WinTrust)
