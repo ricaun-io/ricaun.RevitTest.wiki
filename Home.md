@@ -6,6 +6,8 @@ Start testing with the [RevitTest.Sample](https://github.com/ricaun-io/RevitTest
 
 ## WorkFlow
 
+The [ricaun.RevitTest](https://github.com/ricaun-io/ricaun.RevitTest) Framework is composed by 3 projects:
+
 ```mermaid
 ---
 title: ricaun.RevitTest
