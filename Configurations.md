@@ -1,5 +1,21 @@
+# `NUnit.Version`
+Force to use Revit version to run the test.
+# `NUnit.Language`
+Set language when the Revit process start.
+# `NUnit.Open`
+Force to open new Revit process to run tests.
+# `NUnit.Close` 
+Force to close Revit process when test finish.
+# `NUnit.Timeout` 
+Timeout in minutes.
+# `NUnit.Verbosity` 
+More log.
+# `NUnit.Metadata`
+Disable metadata configuration.
+
 ## ricaun.RevitTest.TestAdapter
 ### Environment Variables
+The `ricaun.RevitTest.TestAdapter` have this global environment variable that overwrite the others configuration, useful to use in `GitHub Actions` or other environment to overwrite the `TestProject` configuration.
 ```
 RICAUN_REVITTEST_TESTADAPTER_NUNIT_VERSION
 RICAUN_REVITTEST_TESTADAPTER_NUNIT_LANGUAGE
