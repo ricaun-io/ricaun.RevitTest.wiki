@@ -13,16 +13,18 @@ RICAUN_REVITTEST_TESTADAPTER_NUNIT_METADATA
 
 ## TestProject
 
-### AssemblyMetadata
-.cs
+### Using `AssemblyMetadata`
+#### `.cs`
 ```c#
 [assembly: AssemblyMetadata("NUnit.Version", "2021")]
 [assembly: AssemblyMetadata("NUnit.Language", "ENU")]
 [assembly: AssemblyMetadata("NUnit.Open", "true")]
 [assembly: AssemblyMetadata("NUnit.Close", "true")]
 [assembly: AssemblyMetadata("NUnit.Verbosity", "1")]
+[assembly: AssemblyMetadata("NUnit.Application", "")]
 ```
-.csproj
+
+#### `.csproj`
 ```xml
 <!-- Release -->
 <ItemGroup Condition="!$(Configuration.Contains('Debug'))">
@@ -35,8 +37,9 @@ RICAUN_REVITTEST_TESTADAPTER_NUNIT_METADATA
     <_Parameter2>true</_Parameter2>
   </AssemblyAttribute>
 </ItemGroup>
+```
 
-### With `.runsettings`
+### Using `.runsettings`
 #### `.csproj`
 ```xml
 <!--.runsettings-->
