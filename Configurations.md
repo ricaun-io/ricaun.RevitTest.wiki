@@ -1,15 +1,24 @@
 # `NUnit.Version`
-Force to use Revit version to run the test.
+Force to use Revit version to run the test. Example `2024`, `2025`...
+
 # `NUnit.Language`
-Set language when the Revit process start.
+Set language when the Revit process start. Example `ENU`, `PTB`... Sample: [RevitTest.Language](https://github.com/ricaun-io/RevitTest.Language)
+
 # `NUnit.Open`
-Force to open new Revit process to run tests.
+Force to open new Revit process to run tests. Default: `false`.
+
 # `NUnit.Close` 
-Force to close Revit process when test finish.
+Force to close Revit process when test finish. Default: `false`.
+
 # `NUnit.Timeout` 
-Timeout in minutes.
+Timeout in minutes. Default: `10`.
+
 # `NUnit.Verbosity` 
-More log.
+More log for the `TestAdapter`. Default: `0` 
+* `0`: Minimal Log
+* `1`: Normal Log
+* `2`: Maximum Log
+
 # `NUnit.Metadata`
 Disable metadata configuration.
 
