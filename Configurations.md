@@ -13,35 +13,6 @@ RICAUN_REVITTEST_TESTADAPTER_NUNIT_METADATA
 
 ## TestProject
 
-### `.runsettings`
-.csproj
-```xml
-<!--.runsettings-->
-<PropertyGroup>
-  <RunSettingsFilePath>$(MSBuildProjectDirectory)\.runsettings</RunSettingsFilePath>
-</PropertyGroup>
-<ItemGroup>
-  <None Update=".runsettings">
-    <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
-  </None>
-</ItemGroup>
-```
-.runsettings
-```xml
-<?xml version="1.0" encoding="utf-8"?>
-<RunSettings>
-  <NUnit>
-    <Version>2021</Version>
-    <Language>pt</Language>
-    <Open>true</Open>
-    <Close>true</Close>
-    <Verbosity>1</Verbosity>
-    <Application></Application>
-    <Metadata>false</Metadata>
-  </NUnit>
-</RunSettings>
-```
-
 ### AssemblyMetadata
 .cs
 ```c#
@@ -64,3 +35,32 @@ RICAUN_REVITTEST_TESTADAPTER_NUNIT_METADATA
     <_Parameter2>true</_Parameter2>
   </AssemblyAttribute>
 </ItemGroup>
+
+### With `.runsettings`
+#### `.csproj`
+```xml
+<!--.runsettings-->
+<PropertyGroup>
+  <RunSettingsFilePath>$(MSBuildProjectDirectory)\.runsettings</RunSettingsFilePath>
+</PropertyGroup>
+<ItemGroup>
+  <None Update=".runsettings">
+    <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+  </None>
+</ItemGroup>
+```
+#### `.runsettings`
+```xml
+<?xml version="1.0" encoding="utf-8"?>
+<RunSettings>
+  <NUnit>
+    <Version>2021</Version>
+    <Language>pt</Language>
+    <Open>true</Open>
+    <Close>true</Close>
+    <Verbosity>1</Verbosity>
+    <Application></Application>
+    <Metadata>false</Metadata>
+  </NUnit>
+</RunSettings>
+```
