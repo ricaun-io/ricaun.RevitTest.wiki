@@ -16,7 +16,7 @@ RICAUN_REVITTEST_TESTADAPTER_NUNIT_METADATA
 ### Using `AssemblyMetadata`
 #### `.cs`
 ```c#
-[assembly: AssemblyMetadata("NUnit.Version", "2021")]
+[assembly: AssemblyMetadata("NUnit.Version", "2024")]
 [assembly: AssemblyMetadata("NUnit.Language", "ENU")]
 [assembly: AssemblyMetadata("NUnit.Open", "true")]
 [assembly: AssemblyMetadata("NUnit.Close", "true")]
@@ -57,7 +57,7 @@ RICAUN_REVITTEST_TESTADAPTER_NUNIT_METADATA
 <?xml version="1.0" encoding="utf-8"?>
 <RunSettings>
   <NUnit>
-    <Version>2021</Version>
+    <Version>2024</Version>
     <Language>pt</Language>
     <Open>true</Open>
     <Close>true</Close>
