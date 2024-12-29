@@ -22,20 +22,6 @@ More log for the `TestAdapter`. Default: `0`
 ## `NUnit.Metadata`
 Disable metadata configuration.
 
-# ricaun.RevitTest.TestAdapter
-## Environment Variables
-The `ricaun.RevitTest.TestAdapter` have this global environment variable that overwrite the others configuration, useful to use in `GitHub Actions` or other environment to overwrite the `TestProject` configuration.
-```
-RICAUN_REVITTEST_TESTADAPTER_NUNIT_VERSION
-RICAUN_REVITTEST_TESTADAPTER_NUNIT_LANGUAGE
-RICAUN_REVITTEST_TESTADAPTER_NUNIT_OPEN
-RICAUN_REVITTEST_TESTADAPTER_NUNIT_CLOSE
-RICAUN_REVITTEST_TESTADAPTER_NUNIT_TIMEOUT
-RICAUN_REVITTEST_TESTADAPTER_NUNIT_VERBOSITY
-RICAUN_REVITTEST_TESTADAPTER_NUNIT_APPLICATION
-RICAUN_REVITTEST_TESTADAPTER_NUNIT_METADATA
-```
-
 # TestProject
 
 ## Using `AssemblyMetadata`
@@ -91,4 +77,18 @@ RICAUN_REVITTEST_TESTADAPTER_NUNIT_METADATA
     <Metadata>false</Metadata>
   </NUnit>
 </RunSettings>
+```
+
+# ricaun.RevitTest.TestAdapter
+## Environment Variables
+The `ricaun.RevitTest.TestAdapter` have this global environment variable that overwrite the others configuration, useful to use in `GitHub Actions` or other environment to overwrite the `TestProject` configuration.
+```
+RICAUN_REVITTEST_TESTADAPTER_NUNIT_VERSION
+RICAUN_REVITTEST_TESTADAPTER_NUNIT_LANGUAGE
+RICAUN_REVITTEST_TESTADAPTER_NUNIT_OPEN
+RICAUN_REVITTEST_TESTADAPTER_NUNIT_CLOSE
+RICAUN_REVITTEST_TESTADAPTER_NUNIT_TIMEOUT
+RICAUN_REVITTEST_TESTADAPTER_NUNIT_VERBOSITY
+RICAUN_REVITTEST_TESTADAPTER_NUNIT_APPLICATION
+RICAUN_REVITTEST_TESTADAPTER_NUNIT_METADATA
 ```
