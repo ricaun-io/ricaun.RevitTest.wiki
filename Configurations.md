@@ -1,29 +1,29 @@
-# `NUnit.Version`
+## `NUnit.Version`
 Force to use Revit version to run the test. Example `2024`, `2025`...
 
-# `NUnit.Language`
+## `NUnit.Language`
 Set language when the Revit process start. Example `ENU`, `PTB`... Sample: [RevitTest.Language](https://github.com/ricaun-io/RevitTest.Language)
 
-# `NUnit.Open`
+## `NUnit.Open`
 Force to open new Revit process to run tests. Default: `false`.
 
-# `NUnit.Close` 
+## `NUnit.Close` 
 Force to close Revit process when test finish. Default: `false`.
 
-# `NUnit.Timeout` 
+## `NUnit.Timeout` 
 Timeout in minutes. Default: `10`.
 
-# `NUnit.Verbosity` 
+## `NUnit.Verbosity` 
 More log for the `TestAdapter`. Default: `0` 
 * `0`: Minimal Log
 * `1`: Normal Log
 * `2`: Maximum Log
 
-# `NUnit.Metadata`
+## `NUnit.Metadata`
 Disable metadata configuration.
 
-## ricaun.RevitTest.TestAdapter
-### Environment Variables
+# ricaun.RevitTest.TestAdapter
+## Environment Variables
 The `ricaun.RevitTest.TestAdapter` have this global environment variable that overwrite the others configuration, useful to use in `GitHub Actions` or other environment to overwrite the `TestProject` configuration.
 ```
 RICAUN_REVITTEST_TESTADAPTER_NUNIT_VERSION
@@ -36,10 +36,10 @@ RICAUN_REVITTEST_TESTADAPTER_NUNIT_APPLICATION
 RICAUN_REVITTEST_TESTADAPTER_NUNIT_METADATA
 ```
 
-## TestProject
+# TestProject
 
-### Using `AssemblyMetadata`
-#### `.cs`
+## Using `AssemblyMetadata`
+### `.cs`
 ```c#
 [assembly: AssemblyMetadata("NUnit.Version", "2024")]
 [assembly: AssemblyMetadata("NUnit.Language", "ENU")]
@@ -49,7 +49,7 @@ RICAUN_REVITTEST_TESTADAPTER_NUNIT_METADATA
 [assembly: AssemblyMetadata("NUnit.Application", "")]
 ```
 
-#### `.csproj`
+### `.csproj`
 ```xml
 <!-- Release -->
 <ItemGroup Condition="!$(Configuration.Contains('Debug'))">
@@ -64,8 +64,8 @@ RICAUN_REVITTEST_TESTADAPTER_NUNIT_METADATA
 </ItemGroup>
 ```
 
-### Using `.runsettings`
-#### `.csproj`
+## Using `.runsettings`
+### `.csproj`
 ```xml
 <!--.runsettings-->
 <PropertyGroup>
@@ -77,7 +77,7 @@ RICAUN_REVITTEST_TESTADAPTER_NUNIT_METADATA
   </None>
 </ItemGroup>
 ```
-#### `.runsettings`
+### `.runsettings`
 ```xml
 <?xml version="1.0" encoding="utf-8"?>
 <RunSettings>
