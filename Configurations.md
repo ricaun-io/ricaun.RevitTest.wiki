@@ -94,7 +94,7 @@ Timeout of the `Tasks` tests in minute.
 [assembly: AssemblyMetadata("ricaun.RevitTest.Application.Tasks.Timeout", "0.10")]
 ```
 
-## Using `AssemblyMetadata`
+## Addin File Configuration
 ### VendorId
 Change the `VendorId` inside the `.addin` to force the `RevitTest` application inside Revit load using the `VendorId`.
 
