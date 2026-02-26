@@ -82,12 +82,14 @@ Disable metadata configuration.
 # ricaun.RevitTest.Application
 ## Using `AssemblyMetadata`
 ### VendorId
-Change the `VendorId` inside the `.addin` to force the `RevitTest` application inside Revit load using the `VendorId`. Support in version [1.11.0]([1.11.0](https://github.com/ricaun-io/ricaun.RevitTest/releases/tag/1.11.0))
+Change the `VendorId` inside the `.addin` to force the `RevitTest` application inside Revit load using the `VendorId`. 
+Support in version [1.11.0](https://github.com/ricaun-io/ricaun.RevitTest/releases/tag/1.11.0)
 ```C#
 [assembly: AssemblyMetadata("ricaun.RevitTest.Application.VendorId", "VendorId")]
 ```
 ### AddInId
-Change the `AddInId` inside the `.addin` to force the `RevitTest` application inside Revit load using the `AddInId`. Support in version [1.11.0]([1.11.0]
+Change the `AddInId` inside the `.addin` to force the `RevitTest` application inside Revit load using the `AddInId`.
+Support in version [1.11.0](https://github.com/ricaun-io/ricaun.RevitTest/releases/tag/1.11.0)
 ```C#
 // The AddInId need to be unique inside Revit, two addin with the same Guid makes Revit to break.
 [assembly: AssemblyMetadata("ricaun.RevitTest.Application.AddInId", "11111111-2222-3333-4444-555555555555")]
