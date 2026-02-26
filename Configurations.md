@@ -80,6 +80,20 @@ Disable metadata configuration.
 ```
 
 # ricaun.RevitTest.Application
+
+## Tasks - async Tests 
+### Name
+If the test contains the `Name`, the test run outside the `RevitAPI` context, this enable to the test to run asynchronous and receive Revit `Idling` events.
+```C#
+[assembly: AssemblyMetadata("ricaun.RevitTest.Application.Tasks.Name", "RevitTask")]
+```
+
+### Timeout
+Timeout of the `Tasks` tests in minute.
+```C#
+[assembly: AssemblyMetadata("ricaun.RevitTest.Application.Tasks.Timeout", "0.10")]
+```
+
 ## Using `AssemblyMetadata`
 ### VendorId
 Change the `VendorId` inside the `.addin` to force the `RevitTest` application inside Revit load using the `VendorId`.
@@ -96,7 +110,6 @@ Change the `AddInId` inside the `.addin` to force the `RevitTest` application in
 // The AddInId need to be unique inside Revit, two addin with the same Guid makes Revit to break.
 [assembly: AssemblyMetadata("ricaun.RevitTest.Application.AddInId", "11111111-2222-3333-4444-555555555555")]
 ```
-
 
 # ricaun.RevitTest.TestAdapter
 ## Environment Variables
