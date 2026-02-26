@@ -91,7 +91,7 @@ If the test contains the `Name`, the test run outside the `RevitAPI` context, th
 ### Timeout
 Timeout of the `Tasks` tests in minute.
 ```C#
-[assembly: AssemblyMetadata("ricaun.RevitTest.Application.Tasks.Timeout", "0.10")]
+[assembly: AssemblyMetadata("ricaun.RevitTest.Application.Tasks.Timeout", "1.0")]
 ```
 
 ## Addin File Configuration
